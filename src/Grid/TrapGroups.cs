@@ -99,10 +99,10 @@ namespace Trapline
         // The talent key of the endless mode that lowers the wear of a pickup (TrapManager.GetCaptureDurabilityCost).
         private const string EndlessTrapCostKey = "Buff/AE_EndlessTrapCost";
 
-        // The ratio of the endless talent of the character, only while the pure endless mode is active, as the game reads it.
+        // The ratio of the endless talent of the character, as the game reads it (TrapManager.GetLeaderTalentRatio): in
+        // each mode since game 1.2.24613.
         private static float EndlessRatio(BattleLogicWorld world)
         {
-            if (!GameKey.IsPureEndlessActive) return 0f;
             var role = world._AgentManager?.GetLeadingRole();
             var buffs = role != null ? AgentTools.GetAgentComponent<BuffComponent>(role) : null;
             return buffs != null ? buffs.GetTalentEffectRatio(EndlessTrapCostKey) : 0f;

@@ -1,3 +1,6 @@
+v1.2.1 - 2026-12-22
+Fixed: The durability that a trap loses at the next pickup counts the talent that lowers this loss in each game mode, as the game does since the Survival Log 1.2 update.
+
 v1.2.0 - 2026-10-22
 Added: The trap grid shows a line with each floor name, and on a floor with two zones a line with the second zone's name over its cells.
 Added: Point at a trap cell to see the game's trap card: name, durability, bait, and prey.
