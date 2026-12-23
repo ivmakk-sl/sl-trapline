@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-23
+
+### Fixed
+
+- The durability that a trap loses at the next pickup counts the talent that lowers this loss in each game mode, as the game does since the Survival Log 1.2 update.
+
 ## [1.2.0] - 2026-10-22
 
 ### Added
